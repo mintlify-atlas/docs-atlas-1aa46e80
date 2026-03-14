@@ -1,0 +1,76 @@
+{
+  "projectType": "saas",
+  "projectName": "Toluca FC",
+  "projectDescription": "Sports club management platform with player registration landing page and admin dashboard for managing players, venues, and training schedules.",
+  "theme": "almond",
+  "primaryColor": "#d24752",
+  "lightColor": "#14324d",
+  "darkColor": "#e6dadd",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/player-registration",
+              "features/admin-dashboard",
+              "features/venue-management",
+              "features/schedule-management"
+            ]
+          },
+          {
+            "group": "Database",
+            "pages": [
+              "database/schema",
+              "database/migrations",
+              "database/supabase-setup"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/environment-variables",
+              "deployment/production-deployment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api-reference/player-registrations"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Public landing page with player registration form",
+    "Admin dashboard with search, filters, and CSV export",
+    "Venue and schedule CRUD management",
+    "Automatic category assignment based on birth year",
+    "Supabase authentication and PostgreSQL database",
+    "Responsive design with dark mode support"
+  ],
+  "publicApiSurface": [
+    "POST /api/player-registrations",
+    "Dashboard component",
+    "PlayerRegistrationForm component",
+    "SedesAdmin component",
+    "HorariosAdmin component"
+  ]
+}
